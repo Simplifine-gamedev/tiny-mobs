@@ -1,0 +1,13 @@
+{
+  "required": true,
+  "package": "com.orca.tinymobs.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "MobEntityMixin",
+    "SpawnerBlockEntityMixin",
+    "CreeperEntityMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

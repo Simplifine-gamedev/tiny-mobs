@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "tiny-mobs",
+  "version": "1.0.0",
+  "name": "Tiny Mobs",
+  "description": "All mobs spawn at quarter size but 4x the quantity",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.orca.tinymobs.TinyMobs"]
+  },
+  "mixins": ["tiny-mobs.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.1",
+    "java": ">=21"
+  }
+}
